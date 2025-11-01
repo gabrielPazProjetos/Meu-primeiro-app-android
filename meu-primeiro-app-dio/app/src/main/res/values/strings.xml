@@ -1,0 +1,28 @@
+<!-- res/values/strings.xml (Português - padrão) -->
+<resources>
+    <string name="app_name">MeuPrimeiroAppDio</string>
+    <string name="welcome_text">Bem-vindo ao meu app!</string>
+</resources>
+
+<!-- res/values-en/strings.xml (Inglês) -->
+<resources>
+    <string name="app_name">MyFirstDioApp</string>
+    <string name="welcome_text">Welcome to my app!</string>
+</resources>
+
+<!-- res/values-es/strings.xml (Espanhol) -->
+<resources>
+    <string name="app_name">MiPrimeraAppDio</string>
+    <string name="welcome_text">¡Bienvenido a mi aplicación!</string>
+</resources>
+
+<!-- res/values-fr/strings.xml (Francês) -->
+<resources>
+    <string name="app_name">MaPremièreAppDio</string>
+    <string name="welcome_text">Bienvenue dans mon application !</string>
+</resources>
+
+<!-- res/values-ru/strings.xml (Russo) -->
+<resources>
+    <string name="app_name">МоеПервоеПриложениеDio</string>
+    <string name="welcome_text">Добро пожаловать в мое приложение!</string>
